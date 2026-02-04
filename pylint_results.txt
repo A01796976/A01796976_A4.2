@@ -1,0 +1,29 @@
+(.venv) PS C:\Users\lucia\OneDrive\Documentos\MNA\04 Trimestre\Calidad\Semana 04\A01796976_A4.2> py -m pylint computeStatistics.py
+************* Module computeStatistics
+computeStatistics.py:1:0: C0103: Module name "computeStatistics" doesn't conform to snake_case naming style (invalid-name)
+sing-dict-items)
+computeStatistics.py:160:0: C0116: Missing function or method docstring (missing-function-docstring)
+computeStatistics.py:166:0: C0116: Missing function or method docstring (missing-function-docstring)
+computeStatistics.py:171:0: C0116: Missing function or method docstring (missing-function-docstring)
+
+-----------------------------------
+Your code has been rated at 9.29/10
+
+(.venv) PS C:\Users\lucia\OneDrive\Documentos\MNA\04 Trimestre\Calidad\Semana 04\A01796976_A4.2> py -m pylint computeStatistics.py
+
+-------------------------------------------------------------------
+Your code has been rated at 10.00/10 (previous run: 9.91/10, +0.09)
+
+
+
+
+(.venv) PS C:\Users\lucia\OneDrive\Documentos\MNA\04 Trimestre\Calidad\Semana 04\A01796976_A4.2> py -m pylint convertNumbers.py      
+
+------------------------------------
+Your code has been rated at 10.00/10
+
+
+(.venv) PS C:\Users\lucia\OneDrive\Documentos\MNA\04 Trimestre\Calidad\Semana 04\A01796976_A4.2> py -m pylint wordCount.py     
+
+------------------------------------
+Your code has been rated at 10.00/10
