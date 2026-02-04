@@ -1,3 +1,4 @@
+# pylint: disable=invalid-name
 """
 computeStatistics.py
 
@@ -49,6 +50,7 @@ def read_numbers(file_path):
 
 
 def compute_mean(numbers):
+    """Calculate mean value"""
     total = 0.0
     count = 0
 
@@ -71,6 +73,7 @@ def compute_sorted(numbers):
 
 
 def compute_median(numbers):
+    """Calculate median value"""
     if len(numbers) == 0:
         return None
 
@@ -94,23 +97,21 @@ def compute_mode(numbers):
 
     freq = {}
     for n in numbers:
-        key = n
-        if key in freq:
-            freq[key] += 1
+        if n in freq:
+            freq[n] += 1
         else:
-            freq[key] = 1
+            freq[n] = 1
 
     max_count = 0
-    for key in freq:
-        if freq[key] > max_count:
-            max_count = freq[key]
+    for _, count in freq.items():
+        max_count = max(max_count, count)
 
     if max_count <= 1:
         return None
 
     modes = []
-    for key in freq:
-        if freq[key] == max_count:
+    for key, count in freq.items():
+        if count == max_count:
             modes.append(key)
 
     if len(modes) != 1:
@@ -158,17 +159,24 @@ def compute_std_dev(variance):
 
 
 def format_value(value):
+    """
+    When the value is None retur N/A
+    """
     if value is None:
         return "N/A"
     return str(value)
 
 
 def write_results(content):
+    """
+    Write the result in a file
+    """
     with open(RESULTS_FILE, "w", encoding="utf-8") as file:
         file.write(content)
 
 
 def main():
+    """Program entry point: reads file, computes statistics, outputs results."""
     if len(sys.argv) < 2:
         print("Usage: python computeStatistics.py fileWithData.txt")
         sys.exit(1)

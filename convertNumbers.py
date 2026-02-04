@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+# pylint: disable=invalid-name
 """
 convertNumbers.py
 
@@ -15,6 +15,7 @@ HEX_DIGITS = "0123456789ABCDEF"
 
 
 def read_integers(file_path):
+    """Validate y convert the values to integer"""
     numbers = []
     line_number = 0
 
@@ -41,6 +42,7 @@ def read_integers(file_path):
 
 
 def to_binary(n):
+    """Cast to bynary"""
     if n == 0:
         return "0"
 
@@ -60,6 +62,7 @@ def to_binary(n):
 
 
 def to_hexadecimal(n):
+    """Cast to hexadecimal"""
     if n == 0:
         return "0"
 
@@ -79,11 +82,13 @@ def to_hexadecimal(n):
 
 
 def write_results(content):
+    """Write results"""
     with open(RESULTS_FILE, "w", encoding="utf-8") as file:
         file.write(content)
 
 
 def main():
+    """Program entry point: reads file, computes statistics, outputs results."""
     if len(sys.argv) < 2:
         print("Usage: python convertNumbers.py fileWithData.txt")
         sys.exit(1)

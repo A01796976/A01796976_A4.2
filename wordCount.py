@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+# pylint: disable=invalid-name
 """
 wordCount.py
 
@@ -32,6 +32,7 @@ def normalize_word(word):
 
 
 def count_words(file_path):
+    """word count"""
     freq = {}
     line_number = 0
 
@@ -66,11 +67,13 @@ def count_words(file_path):
 
 
 def write_results(content):
+    """Write results"""
     with open(RESULTS_FILE, "w", encoding="utf-8") as file:
         file.write(content)
 
 
 def main():
+    """Program entry point: reads file, computes statistics, outputs results."""
     if len(sys.argv) < 2:
         print("Usage: python wordCount.py fileWithData.txt")
         sys.exit(1)
