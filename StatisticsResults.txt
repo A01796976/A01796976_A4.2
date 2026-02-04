@@ -1,0 +1,12 @@
+=== Descriptive Statistics Results ===
+Input file: fileWithData.txt
+Valid items: 69
+
+Mean: 42.768115942028984
+Median: 23.0
+Mode: N/A
+Variance: 14340.890070363368
+Standard Deviation: 119.75345535876352
+
+Elapsed time (seconds): 0.0009925365447998047
+=====================================
